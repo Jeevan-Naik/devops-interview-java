@@ -1,0 +1,49 @@
+﻿# Maven / Java
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+.project
+.classpath
+.settings/
+*.iml
+
+# IntelliJ / IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Windows-specific
+Thumbs.db
+ehthumbs.db
+
+# Local environment / secrets
+*.env
+secrets.properties
+
+# Maven wrapper (if present) - keep if you use mvnw
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+logs/
